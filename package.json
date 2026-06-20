@@ -1,0 +1,19 @@
+{
+    "name": "neo-design-patterns-hw-05",
+    "version": "1.0.0",
+    "description": "Design Patterns Homework - Message Service Implementation",
+    "main": "dist/main.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "ts-node src/main.ts"
+    },
+    "devDependencies": {
+        "@types/node": "^18.19.130",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.3"
+    },
+    "keywords": [],
+    "author": "Anastasiia Novikova <anasta.novikova.05@gmail.com>",
+    "license": "ISC",
+    "type": "commonjs"
+}
